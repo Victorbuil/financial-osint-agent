@@ -1,0 +1,7 @@
+streamlit==1.67.0
+requests
+plotly
+networkx
+pyvis
+feedparser
+reportlab
