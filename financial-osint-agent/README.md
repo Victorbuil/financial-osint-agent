@@ -3,7 +3,7 @@
 Outil de screening d'entreprises françaises à partir de données publiques ouvertes.
 Saisie d'un SIREN ou d'un nom, collecte automatique, score de risque explicable, rapport PDF.
 
-**Démo :** (lien à compléter)
+**Démo :** https://financial-agent-osint-fr.streamlit.app/
 
 ## Fonctionnalités
 
